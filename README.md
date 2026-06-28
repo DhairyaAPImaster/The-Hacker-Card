@@ -44,9 +44,10 @@ Well to make your own such NFC card
 
 ## BOM (its a pretty short BOM there are only like 2 components) ---> 
 
-﻿No. |	Quantity |	Comment	Designator |	Footprint |	Value |	Manufacturer Part |	Manufacturer |	Supplier Part	| Supplier
-1 |	1 |	100nF |	C1 |	C0603 |	100nF | | |				
-2 | 1 |	13.56MHz |	U1 |	TSSOP-8_L3.0-W3.0-P0.65-LS4.9-BL |	13.56MHz |	NT3H2111W0FTTJ |	NXP(恩智浦) |	C2654884 |	LCSC
+| No. | Quantity | Comment | Designator | Footprint | Value | Manufacturer Part | Manufacturer | Supplier Part | Supplier |
+|:---:|:--------:|---------|------------|-----------|-------|-------------------|--------------|---------------|----------|
+| 1 | 1 | 100nF | C1 | C0603 | 100nF | — | — | — | — |
+| 2 | 1 | 13.56MHz | U1 | TSSOP-8_L3.0-W3.0-P0.65-LS4.9-BL | 13.56MHz | NT3H2111W0FTTJ | NXP | C2654884 | LCSC |
 
 
 
